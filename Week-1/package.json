@@ -1,0 +1,23 @@
+{
+  "name": "week-1-assignments",
+  "version": "1.0.0",
+  "description": "Week 1 AI Engineering Assignments (Gemini SDK, LangChain, Tavily, Custom Tools, Agents)",
+  "type": "module",
+  "scripts": {
+    "start:01": "node 01-customer-support/index.js",
+    "start:02": "node 02-interview-evaluator/index.js",
+    "start:03": "node 03-career-research/index.js",
+    "start:04": "node 04-university-helpdesk/index.js",
+    "start:05": "node 05-expense-assistant/index.js",
+    "start:06": "node 06-shopping-advisor/index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@langchain/google": "^0.1.0",
+    "@langchain/tavily": "^1.2.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "^1.0.0",
+    "zod": "^4.6.7"
+  }
+}
